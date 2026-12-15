@@ -1,0 +1,147 @@
+#hero {
+  position: relative;
+  padding: 0;
+  height: 100vh;
+  height: 100svh;
+  min-height: 640px;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--night);
+}
+
+.hero__stage {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.hero__stage > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  overflow: visible;
+}
+.hero__dusk { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .section--hero.is-live .hero__stage > svg { will-change: transform; }
+  .section--hero.is-live .hero__dusk { will-change: transform, opacity; }
+  .section--hero.is-live .hero__content,
+  .section--hero.is-live .hero__bottom { will-change: transform, opacity; }
+  .section--hero.is-live .hero__inner { will-change: transform; }
+}
+@supports (animation-timeline: view()) {
+  .hero--css-scroll { view-timeline: --hero block; }
+  .hero--css-scroll .layer,
+  .hero--css-scroll .hero__dusk,
+  .hero--css-scroll .hero__content,
+  .hero--css-scroll .hero__bottom {
+    animation: hero-lag linear both;
+    animation-timeline: --hero;
+    animation-range: entry-crossing 100% cover 100%;
+  }
+  .hero--css-scroll .layer--sun { animation-name: hero-sun; }
+  .hero--css-scroll .hero__dusk { animation-name: hero-dusk; }
+  .hero--css-scroll .hero__content,
+  .hero--css-scroll .hero__bottom { animation-name: hero-out; }
+}
+@keyframes hero-lag { to { translate: 0 var(--hero-lag, 0px); } }
+@keyframes hero-sun { to { translate: 0 var(--hero-lag, 0px); scale: .9; } }
+@keyframes hero-dusk { to { translate: 0 var(--hero-lag, 0px); opacity: .55; } }
+@keyframes hero-out { 60%, 100% { translate: 0 -150px; opacity: 0; } }
+.hero__fg { fill: var(--night); }
+.hero__fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 26%;
+  background: linear-gradient(to bottom, rgba(11, 20, 38, 0), var(--night));
+}
+.hero__content {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  padding-top: calc(80px + 7vh);
+  padding-bottom: max(4vh, 92px);
+}
+.hero__inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.hero__eyebrow { margin-bottom: 24px; }
+.hero__title {
+  color: var(--paper);
+  filter: drop-shadow(0 6px 24px rgba(11, 20, 38, .35));
+  margin-bottom: 28px;
+}
+.hero__line-mask {
+  padding-block: .12em;
+  margin-block: -.12em;
+}
+.hero__lead {
+  max-width: 620px;
+  margin-bottom: 40px;
+  color: var(--paper);
+  font-weight: 500;
+  text-wrap: pretty;
+  text-shadow: 0 0 18px rgba(11, 20, 38, .7), 0 0 6px rgba(11, 20, 38, .55), 0 1px 2px rgba(11, 20, 38, .6);
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+.hero__actions .btn--ghost { color: var(--paper); }
+.hero__actions .btn { justify-content: center; padding-inline: 0; font-size: 18px; }
+.hero__actions .btn--primary { width: 207px; }
+.hero__actions .btn--ghost { width: 250px; }
+.hero__actions .btn__arrow { font-size: 21px; }
+.hero__bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 84px;
+  z-index: 2;
+  max-width: none;
+  padding-inline: calc(var(--gutter) + 8vw);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.hero__stats {
+  font: 500 19px/1.3 var(--font-body);
+  color: var(--paper-muted);
+  font-variant-numeric: tabular-nums;
+}
+.hero__stats-inner { display: inline-block; text-align: center; }
+.hero__stats b { display: block; margin-bottom: 4px; font-size: 36px; line-height: 1.1; font-weight: 700; color: var(--paper); }
+.hero__star { color: var(--gold); }
+
+@media (max-width: 1199px) {
+  .hero__bottom { display: none; }
+}
+
+@media (max-width: 767px) {
+  #hero { min-height: 700px; }
+  .hero__content { align-items: safe center; padding-top: 96px; padding-bottom: 28px; }
+  .hero__eyebrow { margin-bottom: 28px; }
+  .hero__title { margin-bottom: 32px; font-size: min(48px, calc((100vw - 2 * var(--gutter)) / 8.5)); }
+  .hero__lead { margin-bottom: 44px; }
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 360px;
+    gap: 12px;
+  }
+  .hero__actions .btn { justify-content: center; width: 100%; }
+}

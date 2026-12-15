@@ -1,0 +1,63 @@
+<div class="header__bar">
+  <a href="#hero" class="header__logo" aria-label="Атлас — на главную">
+    <svg class="header__mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+      <circle class="header__ring" cx="50" cy="50" r="44" />
+      <g class="header__ticks">
+        <line x1="50" y1="3" x2="50" y2="11" />
+        <line x1="97" y1="50" x2="89" y2="50" />
+        <line x1="50" y1="97" x2="50" y2="89" />
+        <line x1="3" y1="50" x2="11" y2="50" />
+      </g>
+      <g class="header__needle">
+        <path class="header__needle-gold" d="M50 50 L58 42 L84 50 L58 58 Z M50 50 L58 58 L50 86 L42 58 Z M50 50 L42 58 L16 50 L42 42 Z" />
+        <path class="header__needle-sun" d="M50 50 L42 42 L50 12 L58 42 Z" />
+        <circle class="header__pin" cx="50" cy="50" r="4" />
+      </g>
+    </svg>
+    <span class="header__word-clip" aria-hidden="true"><span class="header__word"><span class="header__word-text">атлас<span class="header__dot">.</span></span></span></span>
+  </a>
+
+  <nav class="header__nav" aria-label="Основная навигация">
+    <ul class="header__list">
+      <li class="header__indicator" aria-hidden="true"></li>
+      <li><a class="header__link" href="#destinations">Направления</a></li>
+      <li><a class="header__link" href="#about">О нас</a></li>
+      <li><a class="header__link" href="#tours">Туры</a></li>
+      <li><a class="header__link" href="#planner">Планировщик</a></li>
+      <li><a class="header__link" href="#reviews">Отзывы</a></li>
+      <li><a class="header__link" href="#contact">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <div class="header__right">
+    <a href="#tours" class="header__fav" aria-label="Избранное: 0">
+      <svg class="header__heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.8 3.7 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.9 1.3-1.8 2.9-2.9 4.9-2.9 3.4 0 5.6 3.3 4.4 6.6-1.8 4.8-9.3 9.4-9.3 9.4z" />
+      </svg>
+      <span class="header__fav-count" aria-hidden="true" hidden>0</span>
+    </a>
+    <a href="#contact" class="header__cta" data-magnetic>Подобрать тур</a>
+    <button class="header__burger" type="button" aria-expanded="false" aria-controls="header-menu" aria-label="Открыть меню">
+      <span class="header__burger-line"></span>
+      <span class="header__burger-line"></span>
+      <span class="header__burger-line"></span>
+    </button>
+  </div>
+</div>
+
+<div class="header__panel" id="header-menu" role="dialog" aria-modal="true" aria-label="Меню" aria-hidden="true" data-lenis-prevent>
+  <div class="container header__panel-inner">
+    <ul class="header__panel-list">
+      <li class="header__item" style="--i: 0"><a class="header__panel-link" href="#destinations">Направления</a></li>
+      <li class="header__item" style="--i: 1"><a class="header__panel-link" href="#about">О нас</a></li>
+      <li class="header__item" style="--i: 2"><a class="header__panel-link" href="#tours">Туры</a></li>
+      <li class="header__item" style="--i: 3"><a class="header__panel-link" href="#planner">Планировщик</a></li>
+      <li class="header__item" style="--i: 4"><a class="header__panel-link" href="#reviews">Отзывы</a></li>
+      <li class="header__item" style="--i: 5"><a class="header__panel-link" href="#contact">Контакты</a></li>
+    </ul>
+    <div class="header__item header__panel-foot" style="--i: 6">
+      <a href="tel:+78005553535" class="header__panel-phone">+7 (800) 555-35-35</a>
+      <a href="#contact" class="header__cta header__panel-cta">Подобрать тур</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,110 @@
+<div class="container">
+  <div class="contact__head">
+    <span class="eyebrow">Заявка</span>
+    <h2 class="h2" id="contact-title">Подберём тур<br>за&nbsp;15&nbsp;минут</h2>
+  </div>
+
+  <div class="contact__grid">
+    <aside class="mgr" aria-label="Ваш менеджер">
+      <p class="mgr__label">Ваш менеджер</p>
+      <div class="mgr__profile">
+        <div class="mgr__top">
+          <span class="mgr__avatar" aria-hidden="true"></span>
+          <div class="mgr__who">
+            <p class="mgr__name" aria-live="polite"></p>
+            <p class="mgr__status"><span class="mgr__dot" aria-hidden="true"></span><span class="mgr__status-text"></span></p>
+          </div>
+        </div>
+        <p class="mgr__quote"></p>
+      </div>
+
+      <div class="mgr__actions">
+        <a class="mgr__btn" href="#" data-stub data-magnetic>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4.5L3 11.4l6.2 2.2L18 7.5l-6.8 7.6 6.3 4.4z" /><path d="M9.2 13.6v5l2.9-3" /></svg>
+          Telegram
+        </a>
+        <a class="mgr__btn" href="#" data-stub data-magnetic>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8.5 8.5 0 1 1 8.4 19z" /><path d="M9.2 8.6c0 3.4 2.8 6.2 6.2 6.2l1.2-1.6-2-1-1 .8a5 5 0 0 1-2.6-2.6l.8-1-1-2z" /></svg>
+          WhatsApp
+        </a>
+        <a class="mgr__btn mgr__btn--call" href="tel:+78005553535" data-magnetic>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" /></svg>
+          <span class="mgr__call-word">Позвонить:</span> +7 (800) 555-35-35
+        </a>
+      </div>
+
+      <dl class="mgr__info">
+        <div><dt>Почта</dt><dd><a href="mailto:hello@atlas.travel">hello@atlas.travel</a></dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно 9:00–21:00</dd></div>
+        <div class="mgr__info-wide"><dt>Офис</dt><dd>Москва, Пресненская наб., 12</dd></div>
+      </dl>
+    </aside>
+
+    <div class="req">
+      <form class="req__form" novalidate aria-labelledby="req-title">
+        <p class="req__title" id="req-title">Оставьте заявку</p>
+        <p class="req__sub">Перезвоним и&nbsp;пришлём подборку из&nbsp;трёх туров.</p>
+
+        <fieldset class="req__fields">
+          <legend class="sr-only">Ваши данные</legend>
+          <div class="tf" data-field="name">
+            <label class="tf__label" for="cf-name">Имя</label>
+            <input class="tf__input" id="cf-name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Анна" aria-describedby="cf-name-err" required>
+            <p class="tf__error" id="cf-name-err" role="alert"></p>
+          </div>
+          <div class="tf" data-field="phone">
+            <label class="tf__label" for="cf-phone">Телефон</label>
+            <input class="tf__input" id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" aria-describedby="cf-phone-err" required>
+            <p class="tf__error" id="cf-phone-err" role="alert"></p>
+          </div>
+          <div class="tf tf--wide tf--select" data-field="direction">
+            <label class="tf__label" for="cf-direction">Куда хотите</label>
+            <span class="tf__control">
+              <select class="tf__input" id="cf-direction" name="direction">
+                <option value="">Пока не определились</option>
+                <option>Япония</option>
+                <option>Мальдивы</option>
+                <option>Исландия</option>
+                <option>Марокко</option>
+                <option>Перу</option>
+                <option>Норвегия</option>
+                <option value="custom">Другое</option>
+              </select>
+              <svg class="tf__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </div>
+          <div class="tf tf--wide" data-field="comment">
+            <label class="tf__label" for="cf-comment">Пожелания</label>
+            <textarea class="tf__input tf__area" id="cf-comment" name="comment" rows="3" maxlength="1000" placeholder="Даты, бюджет, с кем летите"></textarea>
+          </div>
+          <div class="tf tf--wide tf--check" data-field="consent">
+            <label class="check">
+              <input class="check__input" id="cf-consent" name="consent" type="checkbox" aria-describedby="cf-consent-err" required>
+              <span class="check__box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
+              <span class="check__text">Согласен на&nbsp;обработку персональных данных</span>
+            </label>
+            <p class="tf__error" id="cf-consent-err" role="alert"></p>
+          </div>
+        </fieldset>
+
+        <button class="btn btn--primary req__submit" type="submit">
+          <span class="req__spinner" aria-hidden="true"></span>
+          <span class="req__submit-text">Получить подборку</span>
+          <span class="btn__arrow" aria-hidden="true">→</span>
+        </button>
+      </form>
+
+      <div class="req__done" role="status" aria-live="polite" hidden>
+        <svg class="req__ok" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" />
+          <path d="M19 33l9 9 17-19" />
+        </svg>
+        <p class="req__done-title" tabindex="-1">Заявка №&nbsp;<span data-ticket>0000</span> принята</p>
+        <p class="req__done-text"><span data-mgr-first>Анна</span> позвонит в&nbsp;течение 15&nbsp;минут и&nbsp;пришлёт подборку в&nbsp;мессенджер.</p>
+        <button class="btn btn--ghost req__again" type="button">Оформить ещё одну</button>
+      </div>
+
+      <span class="req__glow" aria-hidden="true"></span>
+    </div>
+  </div>
+</div>

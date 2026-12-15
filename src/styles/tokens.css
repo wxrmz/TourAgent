@@ -1,0 +1,37 @@
+:root {
+  --night: #0B1426;
+  --night-2: #13213B;
+  --dusk: #2B2350;
+  --sunset: #FF6B4A;
+  --sunset-2: #FF8A5C;
+  --sunset-deep: #D9472A;
+  --gold: #F4B860;
+  --sand: #F6EBDD;
+  --sea: #1F8A8A;
+  --ink: #0B1426;
+  --paper: #FBF7F1;
+  --paper-muted: rgba(251, 247, 241, .64);
+  --ink-muted: rgba(11, 20, 38, .62);
+  --line-dark: rgba(251, 247, 241, .14);
+  --line-light: rgba(11, 20, 38, .12);
+  --error: #FF8A7A;
+  --signal: #4FD1A5;
+
+  --font-display: 'Unbounded', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-hand: 'Caveat', cursive;
+
+  --container: 1280px;
+  --gutter: clamp(16px, 5vw, 64px);
+  --section-y: clamp(96px, 14vh, 180px);
+  --radius-card: 28px;
+  --radius-pill: 999px;
+  --shadow-warm: 0 30px 60px -20px rgba(255, 107, 74, .35);
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --dur: 0.6s;
+}
+
+@media (max-width: 767px) {
+  :root { --section-y: clamp(64px, 10vh, 88px); }
+}

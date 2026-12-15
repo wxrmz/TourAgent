@@ -1,0 +1,41 @@
+<div class="container reviews__inner">
+  <div class="reviews__head">
+    <div class="reviews__titles">
+      <span class="eyebrow">Отзывы</span>
+      <h2 class="h2" id="reviews-title">Открытки от путешественников</h2>
+    </div>
+    <div class="reviews__rating">
+      <span class="reviews__score"><svg class="reviews__star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg>4,9</span>
+      <span class="reviews__score-note">средняя оценка<br />по 1&nbsp;240 отзывам после поездок</span>
+    </div>
+  </div>
+
+  <div class="reviews__body">
+    <div class="reviews__panel">
+      <div class="reviews__quote" id="reviews-quote" aria-live="polite" aria-atomic="true">
+        <span class="sr-only" data-pos></span>
+        <span class="reviews__mark" aria-hidden="true">“</span>
+        <blockquote class="reviews__text">
+          <div class="reviews__sizers" aria-hidden="true"></div>
+          <p class="reviews__line" data-text></p>
+        </blockquote>
+        <div class="reviews__meta">
+          <p class="reviews__author" data-author></p>
+          <p class="reviews__trip" data-trip></p>
+        </div>
+      </div>
+
+      <div class="reviews__nav">
+        <div class="reviews__controls">
+          <button class="reviews__btn" type="button" data-dir="-1" aria-controls="reviews-quote"><span aria-hidden="true">←</span> Назад</button>
+          <span class="reviews__counter" aria-hidden="true"><span data-current>01</span> / <span data-total>06</span></span>
+          <button class="reviews__btn" type="button" data-dir="1" aria-controls="reviews-quote">Дальше <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="reviews__progress" aria-hidden="true"><span class="reviews__progress-fill"></span></div>
+      </div>
+    </div>
+
+    <div class="reviews__stack" tabindex="0" role="region" aria-roledescription="карусель" aria-label="Отзывы" aria-describedby="reviews-hint"></div>
+    <p class="sr-only" id="reviews-hint">Стрелки влево и вправо листают отзывы</p>
+  </div>
+</div>

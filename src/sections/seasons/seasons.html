@@ -1,0 +1,42 @@
+<div class="container ss-inner">
+  <div class="ss-head">
+    <div class="ss-head__text">
+      <span class="eyebrow">Сезоны</span>
+      <h2 class="h2 ss-title" id="seasons-title">Куда поехать<br><span class="ss-title__in">в&nbsp;<span class="ss-title__month" data-month-in><span class="ss-title__word">октябре?</span></span></span></h2>
+      <p class="lead ss-lead">Выберите месяц — подсветим направления, где сейчас лучший сезон. Нажмите на&nbsp;точку, чтобы узнать погоду и&nbsp;цену.</p>
+    </div>
+    <div class="ss-legend" aria-hidden="true">
+      <span class="ss-legend__item ss-legend__item--best">Лучший сезон</span>
+      <span class="ss-legend__item ss-legend__item--ok">Можно ехать</span>
+      <span class="ss-legend__item ss-legend__item--off">Не сезон</span>
+    </div>
+  </div>
+
+  <div class="ss-months" role="radiogroup" aria-label="Месяц поездки"></div>
+
+  <div class="ss-stage">
+    <div class="ss-map">
+      <svg class="ss-map__svg" aria-hidden="true" focusable="false">
+        <path class="ss-map__grid" />
+        <path class="ss-map__land" />
+      </svg>
+      <svg class="ss-map__svg ss-arcs" aria-hidden="true" focusable="false"></svg>
+      <div class="ss-flights" aria-hidden="true"></div>
+      <span class="ss-home" aria-hidden="true"><span class="ss-home__label">Москва</span></span>
+      <ul class="ss-pins" role="list" aria-label="Направления на карте"></ul>
+    </div>
+    <div class="ss-card" role="status" aria-live="polite" hidden>
+      <button class="ss-card__close" type="button" aria-label="Закрыть карточку"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <p class="ss-card__top"><span class="ss-card__country"></span><span class="ss-card__status"></span></p>
+      <p class="ss-card__title"></p>
+      <p class="ss-card__weather"></p>
+      <p class="ss-card__note"></p>
+      <div class="ss-card__foot">
+        <span class="ss-card__price"></span>
+        <a class="ss-card__link" href="#destinations">Смотреть <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <p class="ss-summary" aria-live="polite"></p>
+</div>

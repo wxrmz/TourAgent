@@ -1,0 +1,79 @@
+.scn-topo {
+  position: absolute;
+  max-width: none;
+  overflow: visible;
+  fill: none;
+  stroke: color-mix(in srgb, var(--ink) 9%, transparent);
+  stroke-width: 1;
+}
+.scn-topo .scn-topo__index { stroke: color-mix(in srgb, var(--sunset-deep) 16%, transparent); stroke-width: 1.4; }
+.scn-topo text {
+  fill: color-mix(in srgb, var(--ink) 30%, transparent);
+  stroke: none;
+  font: 600 13px var(--font-body);
+  letter-spacing: .08em;
+}
+.scn-cloud { position: absolute; display: block; }
+.scn-cloud svg { display: block; width: 100%; height: auto; overflow: visible; }
+.scn-cloud__puff { fill: color-mix(in srgb, var(--paper) 55%, white); }
+.scn-cloud__shade { fill: color-mix(in srgb, var(--sunset) 12%, transparent); }
+.scn-cloud--front { opacity: .92; }
+.scn-sketch {
+  position: absolute;
+  width: var(--size);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  translate: -50% 0;
+  color: color-mix(in srgb, var(--sunset-deep) 72%, transparent);
+}
+.scn-sketch svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.scn-sketch figcaption {
+  font: 600 22px/1.05 var(--font-hand);
+  color: var(--ink-muted);
+  text-align: center;
+  width: 7.5em;
+  text-wrap: balance;
+  rotate: -4deg;
+}
+.scn-sketch--margin-left { left: calc(((100% - var(--container)) / 2 + var(--gutter)) / 2); }
+.scn-sketch--margin-right { left: calc(100% - ((100% - var(--container)) / 2 + var(--gutter)) / 2); }
+.scn-sketch--head-right { left: calc(50% + 380px); }
+.scn-sketch--head-right figcaption { font-size: 26px; width: 12em; }
+.scn-sketch svg * { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.scn-sketch figcaption { opacity: 0; translate: 0 8px; }
+.scn-sketch.is-static svg * { stroke-dashoffset: 0; }
+.scn-sketch.is-static figcaption { opacity: 1; translate: none; }
+.scn-sketch.is-drawn svg * { stroke-dashoffset: 0; transition: stroke-dashoffset 1.6s var(--ease-out); }
+.scn-sketch.is-drawn figcaption { opacity: 1; translate: none; transition: opacity .6s .9s, translate .8s .9s var(--ease-out); }
+.scn-sketch--balloon.is-drawn,
+.scn-sketch--balloon.is-static { animation: scn-bob 6s ease-in-out 1.6s infinite; }
+
+@keyframes scn-bob { 50% { transform: translateY(-10px); } }
+
+@media (max-width: 1359px) {
+  .scn-sketch--margin-left, .scn-sketch--margin-right { display: none; }
+}
+@media (max-width: 1199px) {
+  .scn-sketch--head-right { display: none; }
+}
+@media (max-width: 767px) {
+  .scn-cloud { scale: .62; transform-origin: center; }
+  .scn-topo { scale: .7; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scn-sketch--balloon.is-static { animation: none; }
+  .scn-sketch svg * { stroke-dashoffset: 0; }
+  .scn-sketch figcaption { opacity: 1; translate: none; }
+}

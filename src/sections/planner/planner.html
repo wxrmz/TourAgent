@@ -1,0 +1,68 @@
+<div class="container">
+  <header class="pl-head">
+    <span class="eyebrow">Планировщик</span>
+    <h2 class="h2" id="planner-title">Соберите своё путешествие</h2>
+    <p class="lead pl-lead">Подвигайте ползунки — цена пересчитается мгновенно. Финальную смету менеджер пришлёт за 15&nbsp;минут.</p>
+  </header>
+
+  <div class="pl-layout">
+    <form class="pl-controls" novalidate aria-label="Параметры путешествия">
+      <fieldset class="pl-group">
+        <legend class="pl-label">Направление</legend>
+        <div class="pl-seg pl-seg--dest" data-slot="dest"></div>
+      </fieldset>
+
+      <fieldset class="pl-group">
+        <legend class="pl-label">Сезон</legend>
+        <div class="pl-seg" data-slot="season"></div>
+      </fieldset>
+
+      <div class="pl-group pl-group--row">
+        <div class="pl-range">
+          <div class="pl-label-row">
+            <label class="pl-label" for="pl-nights">Ночей</label>
+          </div>
+          <div class="pl-range__wrap">
+            <output class="pl-range__bubble" for="pl-nights" aria-hidden="true">10</output>
+            <input class="pl-range__input" type="range" id="pl-nights" name="nights" min="3" max="21" step="1" value="10">
+          </div>
+          <div class="pl-range__scale" aria-hidden="true"><span>3</span><span>21</span></div>
+        </div>
+
+        <div class="pl-stepper-group">
+          <span class="pl-label" id="pl-trav-label">Путешественники</span>
+          <div class="pl-stepper" role="group" aria-labelledby="pl-trav-label">
+            <button type="button" class="pl-stepper__btn" data-step="-1" aria-label="Меньше путешественников">−</button>
+            <output class="pl-stepper__value" aria-live="polite">2</output>
+            <button type="button" class="pl-stepper__btn" data-step="1" aria-label="Больше путешественников">+</button>
+          </div>
+        </div>
+      </div>
+
+      <fieldset class="pl-group">
+        <legend class="pl-label">Отель</legend>
+        <div class="pl-hotels" data-slot="hotel"></div>
+      </fieldset>
+
+      <fieldset class="pl-group">
+        <legend class="pl-label">Опции</legend>
+        <div class="pl-options" data-slot="options"></div>
+      </fieldset>
+    </form>
+
+    <aside class="pl-summary" aria-labelledby="pl-summary-title">
+      <div class="pl-summary__art" aria-hidden="true"></div>
+      <h3 class="pl-summary__title" id="pl-summary-title">Ваше путешествие</h3>
+      <dl class="pl-summary__list"></dl>
+      <div class="pl-summary__total">
+        <p class="pl-total" aria-hidden="true">
+          <span class="pl-total__num">0 ₽</span>
+          <span class="pl-total__num pl-total__num--flash">0 ₽</span>
+        </p>
+        <p class="sr-only" aria-live="polite" data-slot="total-sr"></p>
+        <p class="pl-summary__per"></p>
+      </div>
+      <button type="button" class="btn btn--primary pl-summary__cta">Забронировать <span class="btn__arrow" aria-hidden="true">→</span></button>
+    </aside>
+  </div>
+</div>
